@@ -44,7 +44,7 @@ publishing {
             pom {
                 name = 'Allure gRPC Interceptor'
                 description = 'ClientInterceptor that attaches gRPC request/response to Allure reports'
-                url = 'https://github.com/your-org/allure-grpc-interceptor'
+                url = 'https://github.com/yurkki/allure-grpc-interceptor'
                 licenses {
                     license {
                         name = 'The Apache License, Version 2.0'
